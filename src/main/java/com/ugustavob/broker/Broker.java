@@ -53,7 +53,7 @@ public class Broker {
         } catch (IOException e) {
             if (running) System.err.println("[Broker:" + port + "] " + e.getMessage());
         }
-        System.out.println("[Broker-" + id + "] Encerrado.");
+        System.out.println("[Broker:" + id + "] Encerrado.");
     }
 
     public void shutdown() {
